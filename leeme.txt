@@ -1,0 +1,6 @@
+CAMILARTE - paquete del sitio web (con tus fotos y tu logo)
+
+PARA PUBLICAR: descomprime este zip y arrastra la CARPETA completa a app.netlify.com/drop
+(manteniendo adentro la carpeta "img").
+Direccion elegida: https://camilarte.pages.dev
+Si te asignan otra, reemplazala en index.html, robots.txt y sitemap.xml
