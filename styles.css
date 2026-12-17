@@ -133,3 +133,13 @@
       .ribbon-list[aria-hidden]{display:none}
       .ribbon-list{flex-wrap:wrap;justify-content:center}
     }
+
+    body,.brand small,.hero-badge-ring text,.ribbon-list li::after{font-family:Arial,sans-serif}
+    .brand,.hero h1,.seal,.section-head h2,.card h3,.story-copy h2,.order h2,.cart-head h2,.cart-row strong,.category-title,.variety-row h4,.box-copy h4,.ribbon-list li{font-family:Georgia,serif}
+    .photo-gallery{background:#f8faff}
+    .product-gallery-grid{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px}
+    .product-gallery-card{margin:0;overflow:hidden;border:1px solid #dce5f5;border-radius:16px;background:#fff;box-shadow:0 8px 26px #14285810}
+    .product-gallery-card img{display:block;width:100%;aspect-ratio:4/5;object-fit:cover}
+    .product-gallery-card:last-child img{object-fit:contain;background:#f2f6ff}
+    .product-gallery-card figcaption{padding:14px 12px;color:#3d4c6c;font-size:13px;font-weight:600;text-align:center}
+    @media(max-width:760px){.product-gallery-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}.product-gallery-card figcaption{padding:12px 8px;font-size:12px}}
