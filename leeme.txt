@@ -1,6 +1,16 @@
-CAMILARTE - paquete del sitio web (con tus fotos y tu logo)
+CAMILARTE - sitio web estático (con las fotos y el logo)
 
-PARA PUBLICAR: descomprime este zip y arrastra la CARPETA completa a app.netlify.com/drop
-(manteniendo adentro la carpeta "img").
-Direccion elegida: https://camilarte.pages.dev
-Si te asignan otra, reemplazala en index.html, robots.txt y sitemap.xml
+PARA PUBLICAR EN CLOUDFLARE PAGES:
+- Publicá la raíz de este repositorio.
+- Dejá vacío el comando de compilación.
+- Usá "/" como directorio de salida.
+- Manteniendo adentro la carpeta "img".
+
+No es necesario descomprimir un paquete ni ejecutar un proceso de compilación.
+El sitio actual está configurado para https://camilarte.pages.dev/
+Si se usa otro dominio, reemplazalo en index.html, robots.txt y sitemap.xml.
+
+Para probar localmente:
+python3 -m http.server 4173
+
+Documentación completa: README.md
